@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "koreantrain"
+version = "0.1.0"
+description = "Unified Python API for Korean train (SRT, KTX/Korail) reservation"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "djohnkang" },
+]
+keywords = ["srt", "korail", "ktx", "train", "reservation", "korea"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "SRTrain",
+    "korail2",
+    "requests",
+]
+
+[project.optional-dependencies]
+dev = ["python-dotenv"]
+
+[project.urls]
+Homepage = "https://github.com/djohnkang/koreantrain"
+
+[tool.setuptools.packages.find]
+include = ["koreantrain*"]
